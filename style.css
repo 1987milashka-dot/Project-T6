@@ -1,0 +1,56 @@
+body {
+    font-family: sans-serif;
+}
+
+header{
+    background-color: darkblue;
+    color: white;
+}
+
+img{
+    height: 125px;
+    width: 125px;
+    text-align: left;
+}
+
+h1{
+    text-align: center;
+    margin: 5px;
+}
+
+main{
+    display: flex;
+    margin: 10px;
+}
+
+main p{
+    text-align: left;
+    font-size: 30px;
+}
+
+.para{
+    text-align: right;
+    font-size: 30px;
+}
+
+footer{
+    font-size: 30px;
+    background-color: darkblue;
+    color: white;
+}
+
+a{
+    margin: 20px;
+}
+
+div{
+    width: 200px;
+    border: 10px dashed orange;
+    border-radius: 15px;
+    text-align: center;
+    padding: 10px;
+}
+
+div p{
+    text-align: center;
+}
